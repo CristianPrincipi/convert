@@ -1,7 +1,7 @@
 -------------------------------------------
 ---- CONVERT: ruota di conversione ----
 -------------------------------------------
--- Installato da ~/Progetti/convert/linux/install.sh (non modificare qui: si sovrascrive).
+-- Installato da ~/Progetti/Convert/linux/install.sh (non modificare qui: si sovrascrive).
 -- La ruota è una finestra trasparente che copre il monitor; disegna la ruota sotto il cursore.
 
 hl.window_rule({
