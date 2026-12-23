@@ -88,7 +88,7 @@
     "nbtify": "^2.2.0",
     "opentype.js": "^2.0.0",
     "pako": "^3.0.3",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.2",
     "pbf": "^5.1.2",
     "pdf-parse": "^2.4.5",
     "pdfjs-dist": "5.4.296",
@@ -124,7 +124,12 @@
     "oxlint-tsgolint": "7.0.2007",
     "puppeteer": "^25.16.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "~8.3.8"
+  },
+  "overrides": {
+    "epubjs": {
+      "@xmldom/xmldom": "^0.8.15"
+    }
   },
   "lint-staged": {
     "*": "bun run fmt --no-error-on-unmatched-pattern",
